@@ -32,7 +32,7 @@
 - Shipping full-stack AI products end-to-end: **FastAPI/Express backends, React/Next.js frontends, production deployment**
 - Exploring **MCP, secure tool integrations, agent observability, and distributed systems**
 - Final-year **Computer Science & Data Science** undergraduate at GRIET (2027)
-- Explore my work: **[karteeksai1.github.io](https://karteeksai1.github.io)**
+
 🌐 Explore my work: **[karteeksai1.github.io](https://karteeksai1.github.io)**
 
 ---
