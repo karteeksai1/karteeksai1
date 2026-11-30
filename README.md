@@ -27,26 +27,12 @@
 
 ### 👨‍💻 About Me
 
-🤖 AI Engineer building **multi-agent systems and RAG pipelines**
-
-<br>
-
-🧠 Designing agentic architectures with **LangGraph** — supervisor/agent orchestration, hybrid retrieval, parallel dispatch
-
-<br>
-
-🚀 Shipping full-stack AI products end-to-end: **FastAPI/Express backends, React/Next.js frontends, production deployment**
-
-<br>
-
-🔐 Exploring **MCP, secure tool integrations, agent observability, and distributed systems**
-
-<br>
-
-🎓 Final-year **Computer Science & Data Science** undergraduate at GRIET (2027)
-
-<br>
-
+- AI Engineer building **multi-agent systems and RAG pipelines**
+- Designing agentic architectures with **LangGraph** — supervisor/agent orchestration, hybrid retrieval, parallel dispatch
+- Shipping full-stack AI products end-to-end: **FastAPI/Express backends, React/Next.js frontends, production deployment**
+- Exploring **MCP, secure tool integrations, agent observability, and distributed systems**
+- Final-year **Computer Science & Data Science** undergraduate at GRIET (2027)
+- Explore my work: **[karteeksai1.github.io](https://karteeksai1.github.io)**
 🌐 Explore my work: **[karteeksai1.github.io](https://karteeksai1.github.io)**
 
 ---
